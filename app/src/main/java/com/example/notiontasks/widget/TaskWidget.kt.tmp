@@ -1,0 +1,3 @@
+import java.io.File
+val lines = File("C:/Users/13tho/AndroidStudioProjects/Notiontasks/app/src/main/java/com/example/notiontasks/widget/TaskWidget.kt").readLines()
+lines.forEachIndexed { index, line -> println("${index + 1}: $line") }

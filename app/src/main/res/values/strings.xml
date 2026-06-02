@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Notion tasks</string>
+    <string name="shortcut_add_task_short">Ajouter tâche</string>
+    <string name="shortcut_add_task_long">Ajouter une nouvelle tâche</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_back">Retour</string>
+    <string name="settings_save">Sauvegarder</string>
+    <string name="settings_notion_databases">DATABASES NOTION</string>
+    <string name="settings_external_calendars">CALENDRIERS EXTERNES</string>
+    <string name="settings_add_database">Ajouter une Database</string>
+    <string name="settings_add_ical">Ajouter un Calendrier iCal</string>
+    <string name="settings_edit">Modifier</string>
+    <string name="settings_delete">Supprimer</string>
+    <string name="settings_privacy">CONFIDENTIALITÉ</string>
+    <string name="settings_privacy_policy">Politique de confidentialité</string>
+    <string name="settings_maintenance">MAINTENANCE</string>
+    <string name="settings_review_onboarding">Revoir l\'onboarding</string>
+    <string name="settings_biometric_title">Paramètres Verrouillés</string>
+    <string name="settings_biometric_subtitle">Utilisez votre empreinte ou visage pour accéder</string>
+    <string name="settings_cancel">Annuler</string>
+    <string name="settings_validate">Valider</string>
+    <string name="settings_property">PROPRIÉTÉ</string>
+    <string name="settings_drag_handle">Déplacer</string>
+    <string name="settings_database_label">DATABASE</string>
+    <string name="settings_ical_label">CALENDRIER ICAL</string>
+    <string name="settings_nlp_shortcuts">RACCOURCIS TEMPORELS (NLP)</string>
+    <string name="settings_nlp_description">Heures par défaut pour les mots-clés</string>
+    <string name="settings_morning">MATIN</string>
+    <string name="settings_noon">MIDI</string>
+    <string name="settings_evening">SOIR</string>
+    <string name="settings_appearance_security">APPARENCE &amp; SÉCURITÉ</string>
+    <string name="settings_app_theme">THÈME DE L\'APPLICATION</string>
+    <string name="settings_security">SÉCURITÉ</string>
+    <string name="settings_biometric_lock">Verrouillage Biométrique</string>
+    <string name="settings_biometric_description">Protéger l\'accès aux paramètres</string>
+    <string name="settings_calendar">CALENDRIER</string>
+    <string name="settings_show_calendar">Afficher le Calendrier</string>
+    <string name="settings_calendar_description">Désactiver pour une vue épurée</string>
+    <string name="settings_displayed_properties">PROPRIÉTÉS AFFICHÉES</string>
+    <string name="settings_hidden_properties">PROPRIÉTÉS CACHÉES</string>
+    <string name="settings_default">Par défaut</string>
+    <string name="settings_drag_to_show">Glissez ici pour afficher</string>
+    <string name="settings_drag_to_hide">Glissez ici pour cacher</string>
+    <string name="settings_hour_suffix">h</string>
+
+    <!-- Database Dialog -->
+    <string name="db_dialog_add">Ajouter une Database</string>
+    <string name="db_dialog_edit">Modifier la Database</string>
+    <string name="db_dialog_name_label">Nom (ex: Perso, Travail)</string>
+    <string name="db_dialog_id_label">ID de la Database Notion</string>
+    <string name="db_dialog_api_key_label">Clé API Notion</string>
+
+    <!-- iCal Dialog -->
+    <string name="ical_dialog_add">Ajouter un Calendrier iCal</string>
+    <string name="ical_dialog_edit">Modifier le Calendrier</string>
+    <string name="ical_dialog_name_label">Nom du calendrier</string>
+    <string name="ical_dialog_url_label">URL iCal (.ics)</string>
+    <string name="ical_dialog_color_label">Couleur</string>
+
+    <!-- Task Form -->
+    <string name="task_form_edit_title">Modifier la Tâche</string>
+</resources>
